@@ -7,14 +7,12 @@ namespace LabitoriaH_Problem1
     {
         static void Main(string[] args)
         {
-
+            Console.WriteLine("Welcome to Disney Movie Character Tracking System");
             Dictionary<string, string> Movies = new Dictionary<string, string>();
             Dictionary<string, string> Roles = new Dictionary<string, string>();
             Dictionary<string, string> Quotes = new Dictionary<string, string>();
 
             string[] validRoles = { "Protagonist", "Antagonist", "Sidekick", "Supporting" };
-
-            Console.WriteLine("Welcome to Disney Movie Character Tracking System");
 
             while (true)
             {
@@ -28,7 +26,6 @@ namespace LabitoriaH_Problem1
                 Console.Write("Choose an action: ");
 
                 string choice = Console.ReadLine();
-
                 switch (choice)
                 {
                     case "1":
@@ -72,7 +69,6 @@ namespace LabitoriaH_Problem1
                         Movies[name] = movie;
                         Roles[name] = role;
                         Quotes[name] = quote;
-
                         Console.WriteLine($"{name} added successfully!");
                         break;
        
@@ -86,7 +82,7 @@ namespace LabitoriaH_Problem1
                             break;
                         }
 
-                        Console.WriteLine("Leave field blank to keep current value.");
+                        Console.WriteLine("Press Enter to keep the current value.");
 
                         Console.Write($"New Movie Title (Current: {Movies[editName]}): ");
                         string newMovie = Console.ReadLine();
@@ -155,14 +151,12 @@ namespace LabitoriaH_Problem1
                         Console.WriteLine($"Quote:  {Quotes[searchName]}");
                         break;
 
-
                     case "5":
                         if (Movies.Count == 0)
                         {
                             Console.WriteLine("No characters in the system!");
                             break;
                         }
-
                         Console.WriteLine("\n=== ALL DISNEY CHARACTERS ===");
                         foreach (var key in Movies.Keys)
                         {
@@ -174,14 +168,13 @@ namespace LabitoriaH_Problem1
                         }
                         break;
 
-         
                     case "6":
                         Console.Write("Are you sure you want to exit? (Y/N): ");
                         string exitChoice = Console.ReadLine().ToUpper();
 
                         if (exitChoice == "Y")
                         {
-                            Console.WriteLine("Exiting program... Goodbye!");
+                            Console.WriteLine("Exiting program");
                             return;
                         }
                         break;
