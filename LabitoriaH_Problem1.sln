@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabitoriaH_Problem1FP", "LabitoriaH_Problem1\LabitoriaH_Problem1FP.csproj", "{658628C3-2614-46CE-A14D-57575547FD76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{658628C3-2614-46CE-A14D-57575547FD76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{658628C3-2614-46CE-A14D-57575547FD76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{658628C3-2614-46CE-A14D-57575547FD76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{658628C3-2614-46CE-A14D-57575547FD76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42A860D8-BF68-4A73-AE6F-655A8BD474AC}
+	EndGlobalSection
+EndGlobal
