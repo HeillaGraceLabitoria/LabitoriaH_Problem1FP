@@ -16,7 +16,6 @@ namespace LabitoriaH_Problem1
 
             while (true)
             {
-                Console.WriteLine("\n===== MENU =====");
                 Console.WriteLine(" 1 - Add Character");
                 Console.WriteLine(" 2 - Edit Character");
                 Console.WriteLine(" 3 - Remove Character");
@@ -84,12 +83,13 @@ namespace LabitoriaH_Problem1
 
                         Console.WriteLine("Press Enter to keep the current value.");
 
+                      
                         Console.Write($"New Movie Title (Current: {Movies[editName]}): ");
                         string newMovie = Console.ReadLine();
                         if (!string.IsNullOrEmpty(newMovie))
                             Movies[editName] = newMovie;
 
-                        Console.Write($"New Role (Current: {Roles[editName]}): ");
+                        Console.Write($"New Role (Protagonist, Antagonist, Sidekick, Supporting) (Current: {Roles[editName]}): ");
                         string newRole = Console.ReadLine();
                         if (!string.IsNullOrEmpty(newRole))
                         {
@@ -144,7 +144,7 @@ namespace LabitoriaH_Problem1
                             break;
                         }
 
-                        Console.WriteLine("\n=== CHARACTER FOUND ===");
+                        Console.WriteLine("\n |||||||||||||||||||| CHARACTER FOUND ||||||||||||||||||||");
                         Console.WriteLine($"Name:   {searchName}");
                         Console.WriteLine($"Movie:  {Movies[searchName]}");
                         Console.WriteLine($"Role:   {Roles[searchName]}");
@@ -157,10 +157,10 @@ namespace LabitoriaH_Problem1
                             Console.WriteLine("No characters in the system!");
                             break;
                         }
-                        Console.WriteLine("\n=== ALL DISNEY CHARACTERS ===");
+                        Console.WriteLine("\n=== DISNEY CHARACTERS ===");
                         foreach (var key in Movies.Keys)
                         {
-                            Console.WriteLine("--------------------------------------");
+                            Console.WriteLine("|||||||||||||||||||||||||||||||||||||||||||||||||||||");
                             Console.WriteLine($"Name:   {key}");
                             Console.WriteLine($"Movie:  {Movies[key]}");
                             Console.WriteLine($"Role:   {Roles[key]}");
@@ -169,19 +169,13 @@ namespace LabitoriaH_Problem1
                         break;
 
                     case "6":
-                        Console.Write("Are you sure you want to exit? (Y/N): ");
-                        string exitChoice = Console.ReadLine().ToUpper();
-
-                        if (exitChoice == "Y")
+                       
                         {
-                            Console.WriteLine("Exiting program");
                             return;
                         }
-                        break;
+                        
 
-                    default:
-                        Console.WriteLine("Invalid option! Try again.");
-                        break;
+                   
                 }
             }
         }
