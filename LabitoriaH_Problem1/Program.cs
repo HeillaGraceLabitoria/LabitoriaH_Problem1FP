@@ -93,9 +93,10 @@ namespace LabitoriaH_Problem1
                         string newRole = Console.ReadLine();
                         if (!string.IsNullOrEmpty(newRole))
                         {
-                            if (Array.IndexOf(validRoles, newRole) == -1)
+                           //AI
+                           if (Array.IndexOf(validRoles, newRole) == -1)
                             {
-                                Console.WriteLine("Invalid role! Edit cancelled.");
+                                Console.WriteLine("Invalid role");
                                 break;
                             }
                             Roles[editName] = newRole;
@@ -157,7 +158,7 @@ namespace LabitoriaH_Problem1
                             Console.WriteLine("No characters in the system!");
                             break;
                         }
-                        Console.WriteLine("\n=== DISNEY CHARACTERS ===");
+                        Console.WriteLine("\n |||||||||||||||||||| DISNEY CHARACTER  ||||||||||||||||||||");
                         foreach (var key in Movies.Keys)
                         {
                             Console.WriteLine("|||||||||||||||||||||||||||||||||||||||||||||||||||||");
