@@ -93,7 +93,7 @@ namespace LabitoriaH_Problem1
                         string newRole = Console.ReadLine();
                         if (!string.IsNullOrEmpty(newRole))
                         {
-                           //AI
+                           
                            if (Array.IndexOf(validRoles, newRole) == -1)
                             {
                                 Console.WriteLine("Invalid role");
